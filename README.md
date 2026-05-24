@@ -19,8 +19,8 @@ npm install
 npm run dev
 ```
 
-## Deploy (Vercel)
-Push to GitHub → import on vercel.com → auto-deploys on every push.
+## Live
+https://audit-nexivo.vercel.app
 
 ## Built by
 Muskan Challana — [muskanchallana.vercel.app](https://muskanchallana.vercel.app)
